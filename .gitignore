@@ -1,0 +1,6 @@
+/books
+/retriever_store_gemini
+/datatext.txt
+/chat_history.json
+app.py
+.env
